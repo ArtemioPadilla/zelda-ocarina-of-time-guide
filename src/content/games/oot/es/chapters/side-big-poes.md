@@ -39,6 +39,10 @@ Cuántas rupias pagan por alma no está confirmado: en el juego original eran 50
 
 > 💡 Vende cada tanda en cuanto llenes las botellas: los puntos se acumulan en tu tarjeta y no hace falta llevar los 10 a la vez.
 
+## ¿Te lo puedes beber?
+
+Sí: en el remake un Big Poe embotellado se puede beber y hace lo mismo que un Poe normal, así que puede quitarte corazones (comprobado en el juego). Además, las almas de Poe ahora suplican por su vida mientras Link se las toma. Un alma que te bebes ya no cuenta para el coleccionista: no lo hagas si todavía te faltan Big Poes para la botella o la Rupia dorada.
+
 ## Para qué sirve
 
 La botella es la recompensa importante: con las cinco botellas del remake puedes llevar varias hadas a los jefes del final o guardar Fuego Azul e insectos para las Skulltulas de tierra blanda. La Rupia dorada ayuda con las ofrendas a las Grandes Hadas, que suben hasta 500 rupias.

@@ -39,6 +39,10 @@ How many Rupees each soul pays is not confirmed: it was 50 in the original game 
 
 > 💡 Sell each batch as soon as your bottles are full: points build up on your card, so you don’t need to bring all 10 at once.
 
+## Can you drink one?
+
+Yes: in the remake a bottled Big Poe can be drunk and does the same as a regular Poe, so it can take hearts away (checked in the game). Poe souls also plead for their lives now while Link drinks them. A soul you drink no longer counts for the collector: don’t do it while you still need Big Poes for the bottle or the Gold Rupee.
+
 ## Why it’s worth it
 
 The bottle is the big prize: with the remake’s five bottles you can take several fairies to the final bosses, or keep Blue Fire and bugs for the soft-soil Skulltulas. The Gold Rupee helps with the Great Fairy offerings, which go up to 500 Rupees.
